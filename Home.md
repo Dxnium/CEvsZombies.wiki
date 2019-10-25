@@ -3,13 +3,18 @@
 ## Objetivo General
 ➔ Diseñar e implementar un juego de estilo “Plants vs Zombies” en que se apliquen algoritmos
 genéticos, pathfinding y backtracking.
-Objetivos Específicos
+
+
+## Objetivos Específicos
 ➔ Implementar algoritmos genéticos, pathfinding y backtracking en el lenguaje de programación
 C++.
 ➔ Diseñar la solución de un problema mediante OOP aplicada a C++.
 ➔ Implementar un diseño OOP en el lenguaje de programación C++.
 ➔ Implementar patrones de diseño en el lenguaje de programación C++.
-Descripción del Problema
+
+
+## Descripción del Problema
+
 En términos generales, el proyecto consiste en implementar una aplicación desktop que corresponde un
 juego estilo “Plants vs Zombies” ambientado en la aventura universitaria de los estudiantes de la carrera
 Ingeniería en Computadores. El juego genera oleadas de zombies, que representan estudiantes de
